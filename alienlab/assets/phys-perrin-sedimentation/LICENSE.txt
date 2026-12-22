@@ -1,0 +1,4 @@
+Original Perrin apparatus geometry and microscope display textures: CL project,
+CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/ .
+Source: the adjacent build.py and this laboratory's scene.py. No third-party
+geometry or image data are included in this asset directory.

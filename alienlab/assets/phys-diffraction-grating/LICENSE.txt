@@ -1,0 +1,18 @@
+Diffraction-grating apparatus and printed surface textures
+Author: CL project. Licence: CC0-1.0.
+Source: labs/physics/phys-diffraction-grating/scene.py in this repository.
+Dedicated optics geometry is constructed from metre-scale boxes and rods;
+the projected irradiance and engraved scales are Cairo textures on supported
+physical surfaces. There are no downloaded dedicated grating meshes.
+
+The common laboratory is provided unchanged by alienlab.kit.Scene3D.laboratory().
+Its reused assets are listed in alienlab/assets/ASSETS.md:
+- MilkAndBanana, Lab Assets, CC0-1.0:
+  https://opengameart.org/content/lab-assets
+  Laboratory cabinets, shelves and sink.
+- Poly Haven, CC0-1.0, https://polyhaven.com/license
+  painted_plaster_wall (Amal Kumar), wood_table_001
+  (Dimitrios Savva and Rico Cilliers), floor_tiles_06 (Rob Tuytel).
+  https://polyhaven.com/a/painted_plaster_wall
+  https://polyhaven.com/a/wood_table_001
+  https://polyhaven.com/a/floor_tiles_06

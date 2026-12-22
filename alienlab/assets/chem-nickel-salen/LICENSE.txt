@@ -1,0 +1,23 @@
+Nickel–salen laboratory assets
+
+balance_base.glb, balance_beam.glb, balance_pan_left.glb,
+balance_pan_right.glb are metre-scale articulated derivatives of misc_scale.glb
+by MilkAndBanana, Lab Assets, OpenGameArt, CC0 1.0.
+Source: https://opengameart.org/content/lab-assets
+Original archive: https://opengameart.org/sites/default/files/lab_assets.zip
+Licence: https://creativecommons.org/publicdomain/zero/1.0/
+Original archive already present in build/framework3d/lab_assets/; no login or
+additional download was required. build.py contains the conversion (Y-up to
+Z-up; scale 0.008; separate base, beam and pans). Overall balance width 0.480 m.
+
+crystal.glb, crystal_pile.glb, vial_pile.glb, pan_pile.glb and build.py:
+CL project original procedural geometry, CC0-1.0. The grains have varied
+positions, orientations and sizes; their cluster poses depend on the scene seed.
+
+scene.py additionally reuses models/flask.glb (MilkAndBanana, same CC0 licence),
+and Scene3D.laboratory() background models and Poly Haven CC0 PBR surfaces.
+See alienlab/assets/ASSETS.md for all shared source links and attributions.
+The balance dial, labels, specimen tray, hotplate, baths, ice, high-resolution
+glass profiles, funnel, sample vial and liquid geometry are authored directly in
+scene.py by CL, CC0-1.0. Cairo textures are restricted to supported printed
+instrument scales and labels in the 3-D scene. There are no image overlays.

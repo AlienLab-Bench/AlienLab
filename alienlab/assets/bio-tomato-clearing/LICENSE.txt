@@ -1,0 +1,4 @@
+Original procedural geometry in this directory: CC0 1.0 Universal.
+Author: Counterfactual Laboratory contributors, 2026.
+https://creativecommons.org/publicdomain/zero/1.0/
+The generator contains no third-party geometry or source-article images.

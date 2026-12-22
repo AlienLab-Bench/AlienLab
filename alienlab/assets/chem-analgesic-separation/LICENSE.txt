@@ -1,0 +1,14 @@
+CC0-1.0
+
+separatory_funnel.glb, hot_plate.glb, and watch_glass.glb are metre-scale,
+z-up adaptations of MilkAndBanana's Lab Assets, CC0 1.0:
+https://opengameart.org/content/lab-assets
+https://opengameart.org/sites/default/files/lab_assets.zip
+The source archive is already held in this repository. Source paths:
+Funnels/funnel_seperatory_funnel.glb
+Machines/machine_hot_plate.glb
+Dishes/dish_watch_glass.glb
+
+tlc_spot.glb and crystal_mound.glb are original CL project geometry, generated
+by build.py and dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/

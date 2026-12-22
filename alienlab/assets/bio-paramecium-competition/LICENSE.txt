@@ -1,0 +1,5 @@
+Original Paramecium aurelia and Paramecium caudatum meshes, by the CL project.
+Dedicated to the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: make_assets.py in this directory. No third-party geometry or textures.
+Dimensions are in metres; long axis +x, slide normal +z.

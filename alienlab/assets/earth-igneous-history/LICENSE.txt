@@ -1,0 +1,6 @@
+Original procedural mineral, crystal, vesicle and hand-specimen geometry:
+Counterfactual Laboratory contributors, 2026. CC0 1.0.
+Generated in labs/earth/earth-igneous-history/scene.py; no scanned rock texture reused.
+Scene also reuses the shared CC0 microscope by MilkAndBanana:
+https://opengameart.org/content/lab-assets
+Background comes from alienlab.kit.Scene3D.laboratory(); see alienlab/assets/ASSETS.md for existing provenance.

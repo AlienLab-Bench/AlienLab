@@ -1,0 +1,16 @@
+Root meshes and their build.py generator: CL project, CC0-1.0.
+Source: this directory's build.py. No external geometry is included in these meshes.
+
+The environment additionally reuses MilkAndBanana's Lab Assets (CC0-1.0):
+https://opengameart.org/content/lab-assets
+Shared files: models/beaker.glb, models/flask.glb, models/test_tube_rack.glb,
+and the furniture used by Scene3D.laboratory().
+
+The common laboratory uses Poly Haven CC0 surfaces:
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/floor_tiles_06
+See alienlab/assets/ASSETS.md for original authors and dimensions.
+
+Cuvettes, separation vessel, support rack, labels and ceramic dish insert are
+original CL procedural geometry in this environment's drawing.py, CC0-1.0.

@@ -1,0 +1,6 @@
+PEG-gold microscopy core and product-vial geometry: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Reproducible source: build.py in this directory.
+The generic laboratory furniture and microscope are separately catalogued in
+alienlab/assets/ASSETS.md (MilkAndBanana/OpenGameArt and Poly Haven, CC0-1.0).

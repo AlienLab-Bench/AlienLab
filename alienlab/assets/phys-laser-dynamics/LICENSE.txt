@@ -1,0 +1,9 @@
+Original assets optic_mount.glb, crystal_sleeve.glb, rail_carriage.glb,
+yag_rod.glb and their build.py:
+created for Counterfactual Laboratory, 2026. Released under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Dimensions are in metres; +z is up, optical axes are along +x.
+No external apparatus models were downloaded. The laboratory background uses
+shared CL assets, whose original authors and licenses are in alienlab/assets/ASSETS.md.
+The build script uses trimesh, released under the MIT license:
+https://github.com/mikedh/trimesh/blob/main/LICENSE.md

@@ -1,0 +1,7 @@
+Original CL project optical apparatus, CC0-1.0.
+Scene: labs/physics/phys-ray-optics-telescope/scene.py.
+Metre-scale z-up geometry. Lens optical axes are along +x; origin is lens centre.
+objective.glb: 64 mm clear diameter, curvature radius 207 mm.
+eyepiece.glb: 64 mm clear diameter, curvature radius 103 mm.
+mounting_ring.glb: 78 mm outer diameter, 65 mm bore, 16 mm axial depth.
+No third-party geometry is included in these three files.

@@ -1,0 +1,8 @@
+Original capsule_shell.glb and its generator: CL project, CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The asset is an idealized 50 nm silica capsule in metre units. Its geometry is
+optically magnified when relayed to the laboratory's microscopy monitor; the
+100 nm reference shares exactly the same magnification. No third-party geometry
+or textures are included in this environment-specific directory.
+

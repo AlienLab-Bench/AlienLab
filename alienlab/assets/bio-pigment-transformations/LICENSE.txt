@@ -1,0 +1,12 @@
+Pigment transformation apparatus: CL project original procedural geometry,
+CC0-1.0. Source: labs/biology/bio-pigment-transformations/drawing.py.
+The mortar, cells, holders, silica plate, pigment stains, spectroscope and
+projection screen are built in memory; no external mesh download is required.
+
+Reused laboratory models: MilkAndBanana, Lab Assets, CC0-1.0.
+https://opengameart.org/content/lab-assets
+Existing files: alienlab/assets/models/flask.glb, beaker.glb, test_tube_rack.glb.
+
+Shared Scene3D.laboratory() furniture is from the same CC0 pack. Shared wall,
+floor and workbench textures: Poly Haven, CC0-1.0, as documented in
+alienlab/assets/ASSETS.md. No shared asset files were modified.

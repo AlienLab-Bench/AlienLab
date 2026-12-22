@@ -1,0 +1,9 @@
+Phage-growth apparatus and plaque/colony geometry: CL project, 2026.
+Dedicated to the public domain under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Mesh source: alienlab/assets/bio-phage-growth/build.py (assay_spot.glb).
+Apparatus source: labs/biology/bio-phage-growth/scene.py.
+No third-party images, downloaded specimens or generated bitmap assets.
+Shared laboratory furniture and flask/beaker models retain the CC0 licences
+documented in alienlab/assets/ASSETS.md.

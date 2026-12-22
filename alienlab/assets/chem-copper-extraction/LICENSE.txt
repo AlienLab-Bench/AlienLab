@@ -1,0 +1,13 @@
+Copper extraction procedural geometry and physical label textures: CL project, CC0-1.0.
+Generated at runtime by labs/chemistry/chem-copper-extraction/scene.py.
+The scene reuses the shared MilkAndBanana OpenGameArt Lab Assets (CC0-1.0):
+https://opengameart.org/content/lab-assets
+Existing models/beaker.glb, models/flask.glb and models/graduated_cylinder.glb.
+Shared laboratory cabinets and sink are from that pack; shared Poly Haven surfaces
+are CC0-1.0 (see alienlab/assets/ASSETS.md). No new third-party assets downloaded.
+
+DejaVuSans.ttf: DejaVu Sans, copied unmodified from the installed Debian
+fonts-dejavu-core package. Upstream: https://dejavu-fonts.github.io/ .
+Copyright (c) 2003 Bitstream, Inc.; DejaVu changes are public domain.
+The font is distributed under the Bitstream Vera licence, reproduced in
+DejaVu-LICENSE.txt. It is used to rasterize readable labels on 3D surfaces.

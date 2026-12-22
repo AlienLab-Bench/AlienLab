@@ -1,0 +1,17 @@
+Original apparatus and fluorescence-segment geometry: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Files heated_stage.glb, slide.glb, unit_segment.glb are reproduced by build.py
+in this directory. No external geometry is embedded in these files.
+
+The environment separately reuses models/microscope.glb,
+models/micropipette.glb and the shared laboratory furniture by MilkAndBanana,
+from https://opengameart.org/content/lab-assets (CC0 1.0), and the shared
+Poly Haven CC0 laboratory PBR textures catalogued in alienlab/assets/ASSETS.md.
+
+The microscope's image panel is an optical reconstruction using real 3D
+emissive tube geometry at 4 mm per micrometre of specimen. The physical
+100 x 70 micrometre graticule and monitor case provide the scale. Scientific
+results are never plotted into textures. Printed labels and the input clock
+are physical surfaces or supported seven-segment geometry, before ray tracing.

@@ -1,0 +1,4 @@
+Original geometry: CL project, 2026. CC0-1.0.
+Files: build.py, rotation_mount.glb, optical_rail.glb, pockels_housing.glb.
+Source: the adjacent procedural build.py; no third-party geometry was imported.
+https://creativecommons.org/publicdomain/zero/1.0/

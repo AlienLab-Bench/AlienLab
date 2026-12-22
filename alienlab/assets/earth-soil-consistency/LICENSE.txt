@@ -1,0 +1,11 @@
+Original procedural specimen meshes, apparatus and printed reference textures
+in labs/earth/earth-soil-consistency/scene.py:
+CL project, CC0-1.0.
+
+Reused shared assets (not duplicated here):
+MilkAndBanana, Lab Assets, CC0-1.0
+https://opengameart.org/content/lab-assets
+models/beaker.glb and the shared laboratory cabinet/sink models.
+
+Shared laboratory PBR surfaces: Poly Haven, CC0-1.0.
+See alienlab/assets/ASSETS.md for individual authors and source URLs.

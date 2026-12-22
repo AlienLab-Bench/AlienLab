@@ -1,0 +1,12 @@
+Original CL prism spectrometer geometry and fixed graticule artwork.
+Author: CL project, 2026. Licence: CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+prism.glb is reproduced by build.py: 90 x 74 x 70 mm solid glass wedge,
+metres, z-up, underside z=0. Other instrument geometry is procedural in
+labs/physics/phys-prism-dispersion/scene.py. No third-party instrument
+models or generated picture assets are included in this directory.
+
+The shared laboratory background separately reuses MilkAndBanana's CC0
+OpenGameArt Lab Assets and Poly Haven CC0 surfaces, documented in the
+repository-wide alienlab/assets/ASSETS.md.

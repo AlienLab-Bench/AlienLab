@@ -1,0 +1,18 @@
+Hill carbon coupling apparatus — CL project, CC0-1.0.
+
+The specialised cuvettes and sockets, reference rack, syringe, flat-window
+plant chamber, waterweed leaves, lamp,
+paper assay cassette, clock and printed reference scales are procedural
+geometry in labs/biology/bio-hill-carbon-coupling/drawing.py.
+They are original CL geometry and may be redistributed under CC0-1.0.
+
+Reused models: models/beaker.glb, models/flask.glb,
+models/test_tube_rack.glb and the common laboratory cabinets/sink.
+Author: MilkAndBanana. Licence: CC0-1.0.
+Source: https://opengameart.org/content/lab-assets
+Archive: https://opengameart.org/sites/default/files/lab_assets.zip
+
+The unmodified shared Scene3D.laboratory() also uses Poly Haven CC0
+wood_table_001, floor_tiles_06 and painted_plaster_wall surfaces.
+Their authors and canonical links are recorded in alienlab/assets/ASSETS.md.
+No new third-party files are downloaded for this environment.

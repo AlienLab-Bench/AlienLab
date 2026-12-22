@@ -1,0 +1,7 @@
+The polarizer_ring.glb and polarizer_sheet.glb meshes and their build.py
+generator were created for the Counterfactual Laboratory project.
+Author: CL project. License: CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The shared laboratory background is reused, without modification, from alienlab/kit
+and alienlab/assets. Third-party authors and source URLs are recorded in alienlab/assets/ASSETS.md.

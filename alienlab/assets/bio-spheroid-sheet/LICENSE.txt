@@ -1,0 +1,16 @@
+SPDX-License-Identifier: CC0-1.0
+
+Original assets by the CL project, 2026. To the extent possible under law, the
+authors waive all copyright and related rights in build.py, spheroid.glb and
+tissue_section.glb under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The models are generated from mathematical geometry by build.py. No downloaded
+biological image or third-party geometry is included. Dimensions are metres;
+z points up and the bottom of each model is z=0.
+
+The drawing reuses the shared MilkAndBanana Lab Assets microscope, micropipette,
+glassware and laboratory background models under CC0 1.0, already catalogued in
+alienlab/assets/ASSETS.md: https://opengameart.org/content/lab-assets
+It also uses the shared Poly Haven CC0 laboratory surface textures, whose
+individual authors and URLs are recorded in that same catalogue.

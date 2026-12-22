@@ -1,0 +1,4 @@
+Alluvial fan apparatus geometry and printed laboratory scales are original CL project work.
+CC0-1.0. Generated directly by labs/earth/earth-alluvial-fan/scene.py.
+No downloaded assets are duplicated in this directory. Shared laboratory furniture,
+glassware models and PBR surfaces retain the sources and CC0 licences in alienlab/assets/ASSETS.md.

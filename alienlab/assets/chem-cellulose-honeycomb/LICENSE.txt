@@ -1,0 +1,3 @@
+Original procedural geometry by the CL project (2026), dedicated to the public domain under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+The source generator is build.py in this directory. No third-party mesh is included here.

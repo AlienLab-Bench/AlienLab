@@ -1,0 +1,8 @@
+Iron colour comparator geometry and physical label textures are original CL work.
+Copyright (c) 2026 CL contributors. Released under CC0-1.0.
+Procedural source: labs/chemistry/chem-iron-colorimetry/scene.py
+
+Reused shared assets (no copied third-party files in this directory):
+MilkAndBanana, Lab Assets, https://opengameart.org/content/lab-assets , CC0-1.0:
+beaker.glb, flask.glb, test_tube_rack.glb, and laboratory furniture via alienlab.kit.
+Shared PBR surfaces: Poly Haven, CC0-1.0, as documented in alienlab/assets/ASSETS.md.

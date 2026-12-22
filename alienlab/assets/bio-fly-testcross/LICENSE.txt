@@ -1,0 +1,4 @@
+Original procedural Drosophila voucher meshes and build.py: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+No external mesh, photograph, texture or font is bundled here.

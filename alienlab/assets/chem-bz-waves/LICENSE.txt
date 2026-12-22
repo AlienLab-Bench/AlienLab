@@ -1,0 +1,8 @@
+BZ wavefront mesh and its generator: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: build.py in this directory. Original geometry; no third-party mesh.
+The unit annulus has outer radius 1, inner radius 0.92 and thickness 0.001.
+The scene scales its radial dimensions by the measured radius in metres and
+its vertical dimension by 0.001, giving 1 micrometre thickness.

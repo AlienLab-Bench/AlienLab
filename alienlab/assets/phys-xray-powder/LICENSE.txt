@@ -1,0 +1,6 @@
+CC0 1.0 Universal
+
+Original powder-camera housings, geometry generator, instrument geometry and
+display textures by the CL project. Dedicated to the public domain under CC0-1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+No external geometry or image source is included in this directory.

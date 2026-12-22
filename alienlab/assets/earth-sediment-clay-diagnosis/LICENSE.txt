@@ -1,0 +1,15 @@
+Original sediment-scene geometry and graduation textures:
+Author: CL project. SPDX-License-Identifier: CC0-1.0.
+Source generator: labs/earth/earth-sediment-clay-diagnosis/scene.py
+All dimensions are metres, z upwards. No generated-image assets are used.
+
+Reused third-party assets (already stored in alienlab/assets/models):
+MilkAndBanana, Lab Assets, https://opengameart.org/content/lab-assets
+CC0-1.0; directly downloadable without login.
+Models: beaker.glb, flask.glb, pipette.glb, petri.glb, and the standard
+laboratory cabinets, sink and shelf provided by Scene3D.laboratory().
+
+The common laboratory also uses Poly Haven CC0-1.0 materials:
+painted_plaster_wall (Amal Kumar), wood_table_001 (Dimitrios Savva / Rico
+Cilliers), floor_tiles_06 (Rob Tuytel). Their source links and scales are in
+alienlab/assets/ASSETS.md. That shared catalogue is intentionally not edited here.

@@ -1,0 +1,4 @@
+Original geometry, ruler artwork and procedural sand texture by the CL project.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: build.py here and the laboratory's scene.py. No third-party image inputs.

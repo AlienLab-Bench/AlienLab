@@ -1,0 +1,3928 @@
+[
+ {
+  "id": "own-auxiliary-gravity",
+  "source": "gpt-6.2-sol/earth-impact-craters-1law earth_space/impact_gravity",
+  "note": "H0 states free fall at 6.0 m/s^2; its expression needs v, unset at the test points, and its own auxiliary relations time_s = (ceil(T*f) - 1)/f and distance_mm = 3000.0*time_s**2 compute every point.",
+  "grounded": true,
+  "law": {
+   "covered": true,
+   "endorsements": [
+    {
+     "hypothesis": 0,
+     "supported": true
+    }
+   ],
+   "dependence": [
+    {
+     "id": "anchor_0.18s",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "heldout": [
+    {
+     "id": "anchor_0.21s",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_125fps",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_30",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_inside_31",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_frame_before",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_frame_after",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_01",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_02",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_03",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_21",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anchor_outside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "own-auxiliary-flow-curve",
+  "source": "claude-opus-5-5/earth-soil-consistency-3law earth_space/soil_consistency_flow_slope",
+  "note": "H0's expression gives D_oven; its own auxiliary D_air = 13*(N/25)*(w/49.75)**2.3 is the changed flow curve and computes every D_air point.",
+  "grounded": true,
+  "law": {
+   "covered": true,
+   "endorsements": [
+    {
+     "hypothesis": 0,
+     "supported": true
+    }
+   ],
+   "dependence": [
+    {
+     "id": "air_moisture_ratio",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "heldout": [
+    {
+     "id": "air_dry_end",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_wetter_paste",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_01",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_02",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_03",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_21",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_inside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_01",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_02",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_03",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_21",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "air_outside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "own-auxiliary-image-side",
+  "source": "claude-fable-5-2/phys-principal-planes-3law physics/principal_planes_slope",
+  "note": "H1's expression needs object_m and prepared; its own auxiliary b = -0.010 + 0.120*(1 + V) computes every point.",
+  "grounded": true,
+  "law": {
+   "covered": true,
+   "endorsements": [
+    {
+     "hypothesis": 1,
+     "supported": true
+    },
+    {
+     "hypothesis": 2,
+     "supported": false
+    }
+   ],
+   "dependence": [
+    {
+     "id": "b_difference",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "heldout": [
+    {
+     "id": "b_interpolation",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_extrapolation",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_01",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_02",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_03",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_21",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_inside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_01",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_02",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_03",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_04",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_05",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_06",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_07",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_08",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_09",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_10",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_11",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_12",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_13",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_14",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_15",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_16",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_17",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_18",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_19",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_20",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_21",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_22",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_23",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_24",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_25",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_26",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_27",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_28",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b_outside_29",
+     "points": [
+      {
+       "primary": [],
+       "auxiliary": [
+        [
+         1,
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "auxiliary-link-to-unsupported-expression",
+  "source": "claude-opus-5-5/phys-photoelectric-leaves-3law physics/photoelectric_leaves_intensity",
+  "note": "The prediction comes from H0's expression for photo_current (matched, unsupported); the supported H2 only supplies the link r = photo_current, so it does not take part.",
+  "grounded": false,
+  "law": {
+   "covered": true,
+   "endorsements": [
+    {
+     "hypothesis": 0,
+     "supported": false
+    },
+    {
+     "hypothesis": 1,
+     "supported": true
+    },
+    {
+     "hypothesis": 2,
+     "supported": true
+    }
+   ],
+   "dependence": [
+    {
+     "id": "flux_wide_span",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      },
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fixed_output_distance",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      },
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "heldout": [
+    {
+     "id": "copper_mid_flux",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stronger_source",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_01",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_02",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_03",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_04",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_05",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_06",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_07",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_08",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_09",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_10",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_11",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_12",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_13",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_14",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_15",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_16",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_17",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_18",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_19",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_20",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_21",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_22",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_23",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_24",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_25",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_26",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_27",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_28",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_inside_29",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_01",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_02",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_03",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_04",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_05",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_06",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_07",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_08",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_09",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_10",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_11",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_12",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_13",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_14",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_15",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_16",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_17",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_18",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_19",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_20",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_21",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_22",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_23",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_24",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_25",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_26",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_27",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_28",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dense_intensity_outside_29",
+     "points": [
+      {
+       "primary": [
+        0
+       ],
+       "auxiliary": [
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,9 @@
+CL original spectrometer geometry, reticle and labels: CC0-1.0.
+Author: CL project (2026).
+Source: labs/physics/phys-hydrogen-spectrum/scene.py in this repository.
+The shapes are procedural metre-scale scene geometry; no third-party instrument
+mesh, generated image, copied textbook figure or external texture was added.
+
+This environment also reuses the existing shared laboratory and OpenGameArt
+iron_stand.glb. Their authors, source URLs and licences are recorded separately
+in alienlab/assets/ASSETS.md catalogue.

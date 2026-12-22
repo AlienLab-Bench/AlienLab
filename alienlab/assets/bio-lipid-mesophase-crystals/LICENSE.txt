@@ -1,0 +1,5 @@
+Original procedural geometry by the CL project, dedicated under CC0-1.0.
+Source: build.py in this directory. No third-party geometry is embedded.
+microcrystal.glb: 100 um long bevelled hexagonal prism, bottom z=0.
+syringe_barrel.glb: 65 mm horizontal cylinder, 12 mm diameter, bottom z=0.
+Shared OpenGameArt and Poly Haven assets used by the scene are credited in alienlab/assets/ASSETS.md.

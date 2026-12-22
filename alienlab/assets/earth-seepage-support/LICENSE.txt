@@ -1,0 +1,9 @@
+Original procedural sand microtexture and permeameter scene geometry: CL project.
+License: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+Texture generator: alienlab/assets/earth-seepage-support/build.py.
+Apparatus geometry: labs/earth/earth-seepage-support/scene.py.
+
+Shared iron stand and beaker: MilkAndBanana, OpenGameArt Lab Assets, CC0-1.0.
+https://opengameart.org/content/lab-assets
+Shared laboratory furniture and Poly Haven materials retain the catalog licences
+in alienlab/assets/ASSETS.md; no separate third-party asset is downloaded here.

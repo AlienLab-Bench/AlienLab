@@ -1,0 +1,4 @@
+Original heated_cell.glb and its build.py: CL project, CC0-1.0.
+The procedural apparatus and screen textures in this laboratory's scene.py are
+also CL original work, CC0-1.0. No third-party geometry is embedded in these files.
+https://creativecommons.org/publicdomain/zero/1.0/

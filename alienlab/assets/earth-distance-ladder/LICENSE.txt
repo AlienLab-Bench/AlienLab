@@ -1,0 +1,4 @@
+Astronomical distance ladder telescope geometry and generator
+Author: CL project. Original work. CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+No third-party geometry or textures are included in this directory.

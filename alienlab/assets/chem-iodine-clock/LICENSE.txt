@@ -1,0 +1,4 @@
+Iodine-clock apparatus geometry and printed surface textures are original CL project work, CC0-1.0.
+They are constructed directly in labs/chemistry/chem-iodine-clock/scene.py.
+No third-party geometry or images are redistributed in this directory.
+Shared laboratory assets retain the licenses recorded in alienlab/assets/ASSETS.md.

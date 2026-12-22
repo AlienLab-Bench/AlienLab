@@ -1,0 +1,13 @@
+Rolling-race apparatus geometry and printed surfaces: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The adjustable ramp, supports, horizontal course, metric rule, gate, clock,
+uniform rolling bodies, and attached paint marks are original metre-scale
+procedural geometry. Continuous radii and annulus inner-radius ratios are
+constructed at render time; no external mesh is used for these components.
+
+Shared laboratory furniture and the accessory beaker reuse MilkAndBanana's
+Lab Assets, CC0 1.0, https://opengameart.org/content/lab-assets .
+Shared PBR textures reuse the Poly Haven CC0 textures listed in
+alienlab/assets/ASSETS.md. No changes to the shared asset catalogue are made here.

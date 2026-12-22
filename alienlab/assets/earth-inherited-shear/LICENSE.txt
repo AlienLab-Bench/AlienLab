@@ -1,0 +1,4 @@
+CL project, 2026. Original procedural sand microtexture and dedicated sandbox geometry.
+CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/
+The reproducible geometry source is labs/earth/earth-inherited-shear/scene.py.
+No paper figures or third-party textures are copied into this directory.

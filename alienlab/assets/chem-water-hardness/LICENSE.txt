@@ -1,0 +1,16 @@
+Water-hardness laboratory scene
+
+Original procedural meshes, physical labels, liquid meshes and settled-solid
+geometry in labs/chemistry/chem-water-hardness/scene.py are by the CL project,
+released under CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/.
+
+No external assets were newly downloaded for this environment. Existing shared
+assets reused here are:
+- MilkAndBanana, Lab Assets (OpenGameArt), CC0-1.0:
+  https://opengameart.org/content/lab-assets
+  models/iron_stand.glb, models/beaker.glb, models/pipette.glb, and the common
+  laboratory cabinets and sink loaded by Scene3D.laboratory().
+- CL project, models/titration/burette.glb, CC0-1.0.
+- Poly Haven CC0 surfaces loaded by Scene3D.laboratory(): painted_plaster_wall
+  (Amal Kumar), wood_table_001 (Dimitrios Savva and Rico Cilliers), floor_tiles_06
+  (Rob Tuytel). Sources and dimensions are in alienlab/assets/ASSETS.md.

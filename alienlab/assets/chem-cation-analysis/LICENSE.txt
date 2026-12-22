@@ -1,0 +1,4 @@
+Original filter_crucible.glb, precipitate_grain.glb and their build.py:
+Created for AlienLab, 2026. Dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+No downloaded meshes or textures are included in this directory.

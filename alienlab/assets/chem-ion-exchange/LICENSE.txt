@@ -1,0 +1,27 @@
+CL ion-exchange scene geometry and printed comparator designs
+Author: CL project
+Licence: CC0-1.0
+Source: labs/chemistry/chem-ion-exchange/scene.py in this repository.
+
+The custom packed column, stopcock, resin grains, receiving flask, tube rack,
+assay-card holders and reference cards are procedural metre-scale geometry.
+They are generated in the scene rather than redistributed as mesh files.
+
+The scene reuses existing models/iron_stand.glb, models/beaker.glb and
+models/test_tube_rack.glb by MilkAndBanana, CC0-1.0:
+https://opengameart.org/content/lab-assets
+
+The common laboratory furniture is from the same CC0 pack. Shared PBR surfaces
+are Poly Haven CC0: painted_plaster_wall (Amal Kumar), wood_table_001
+(Dimitrios Savva and Rico Cilliers), floor_tiles_06 (Rob Tuytel).
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/floor_tiles_06
+
+Bundled DejaVuSans.ttf: DejaVu project, Bitstream Vera licence; DejaVu changes
+are public domain. Source: https://dejavu-fonts.github.io/ . Unmodified font
+from the system fonts-dejavu-core package. See DejaVuSans-LICENSE.txt.
+
+CL original neutral-density wedge comparator face,
+mechanical carriage/guide and uniform-capacity titration-paper front.
+Procedural geometry and fixed scale textures in scene.py, CC0-1.0.

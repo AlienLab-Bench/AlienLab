@@ -1,0 +1,3 @@
+Double-slit apparatus procedural geometry and printed textures: CL project, CC0-1.0.
+Source: labs/physics/phys-double-slit/scene.py (metres, z up).
+The shared laboratory uses the separately documented MilkAndBanana and Poly Haven CC0 assets.

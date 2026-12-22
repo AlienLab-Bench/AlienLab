@@ -1,0 +1,6 @@
+CL original apparatus geometry and printed apparatus textures: CC0-1.0.
+Source: build.py and labs/earth/earth-cloud-dewpoint/scene.py.
+The cloud bottle and cold cup are original meshes; no third-party mesh is embedded.
+Common laboratory furniture / beaker / pipette are loaded separately from the
+repository's MilkAndBanana OpenGameArt Lab Assets (CC0-1.0), and the common room
+uses the repository's Poly Haven CC0 material textures.

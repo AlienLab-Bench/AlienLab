@@ -1,0 +1,5 @@
+Cavendish apparatus geometry: CL project original work, 2026.
+CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+The included generator is the source of torsion_head.glb. No third-party meshes.
+The scene uses the existing alienlab/kit shared laboratory assets, whose credits are
+recorded in alienlab/assets/ASSETS.md.

@@ -1,0 +1,21 @@
+Quartz optical-rotation apparatus: CL project, 2026, CC0-1.0.
+
+The optical breadboard, supported polarizers, serial quartz cells, lamp,
+prism spectrometer housing, acquisition-panel housing, reference rack, printed
+scales, and input cards are original procedural metre-scale geometry/textures
+for the quartz rotation apparatus. The scientific
+irradiance is supplied by the environment; no generated image assets are used.
+No separate downloadable instrument model was imported.
+
+The unchanged Scene3D.laboratory() background reuses:
+- MilkAndBanana, Lab Assets, CC0-1.0:
+  https://opengameart.org/content/lab-assets
+  Cabinet, sink and shelf-cabinet models in alienlab/assets/models/.
+- Poly Haven, CC0, surface textures:
+  https://polyhaven.com/a/painted_plaster_wall (Amal Kumar)
+  https://polyhaven.com/a/wood_table_001 (Dimitrios Savva; Rico Cilliers)
+  https://polyhaven.com/a/floor_tiles_06 (Rob Tuytel)
+  https://polyhaven.com/license
+
+All spectral fields and scales are applied to real 3D surfaces before SAPIEN
+ray tracing. They are not added as overlays to camera output.

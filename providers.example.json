@@ -1,0 +1,22 @@
+{
+  "responses": {
+    "backend": "responses", "base_url": "https://api.openai.com/v1",
+    "key_file": "openai.key", "effort": "xhigh", "models": {"gpt-6.2-sol": {}}
+  },
+  "anthropic": {
+    "backend": "anthropic", "base_url": "https://api.anthropic.com",
+    "key_file": "anthropic.key", "effort": "high", "models": {"claude-opus-5-5": {}}
+  },
+  "gemini": {
+    "backend": "gemini", "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "key_file": "gemini.key", "effort": "high", "models": {"gemini-4-neon": {}, "gemini-4-hydrogen": {}}
+  },
+  "compatible": {
+    "backend": "openai", "base_url": "https://api.deepseek.com",
+    "key_file": "deepseek.key", "effort": "high", "models": {"deepseek-flash": {}}
+  },
+  "local-vllm": {
+    "backend": "openai", "base_url": "http://127.0.0.1:8000/v1",
+    "effort": "high", "models": {"Qwen/Qwen4-35B-A3B": {"extra": {"reasoning_effort": "high"}}}
+  }
+}

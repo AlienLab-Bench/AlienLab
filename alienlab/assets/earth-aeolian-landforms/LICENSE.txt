@@ -1,0 +1,17 @@
+Aeolian laboratory apparatus and procedural surface geometry
+Author: CL project
+License: CC0-1.0
+Source: labs/earth/earth-aeolian-landforms/scene.py
+
+The transparent wind tunnel, fan, flow straightener, ruled sample carrier,
+movable sediment surfaces and measurement fixtures are original procedural
+geometry, with all coordinates in metres and +Z upwards.
+
+The scene also uses existing shared assets, which remain in their original
+alienlab/assets locations:
+- MilkAndBanana, Lab Assets, CC0-1.0:
+  https://opengameart.org/content/lab-assets
+  models/beaker.glb and the shared laboratory cabinetry/sink.
+- Poly Haven, CC0-1.0: painted_plaster_wall (Amal Kumar), wood_table_001
+  (Dimitrios Savva and Rico Cilliers), floor_tiles_06 (Rob Tuytel).
+  https://polyhaven.com/license

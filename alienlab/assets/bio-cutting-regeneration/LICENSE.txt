@@ -1,0 +1,6 @@
+root.glb, root_curved.glb, leaf.glb, leaf_surface.png, leaf_young_surface.png and build.py: original geometry and texture by CL project, CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+These parametric plant meshes support varying root length, diameter and position.
+Shared apparatus/background: MilkAndBanana Lab Assets, CC0-1.0,
+https://opengameart.org/content/lab-assets
+Shared room PBR textures: Poly Haven, CC0-1.0; see alienlab/assets/ASSETS.md.

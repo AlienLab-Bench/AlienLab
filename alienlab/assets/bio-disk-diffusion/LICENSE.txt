@@ -1,0 +1,5 @@
+Original disk-diffusion apparatus meshes and procedural textures: CL project.
+Dedicated to the public domain under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+build.py produces meter-scale Z-up spreader.glb and forceps.glb.
+No third-party geometry is incorporated in these two assets.

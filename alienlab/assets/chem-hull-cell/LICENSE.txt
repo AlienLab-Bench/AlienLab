@@ -1,0 +1,11 @@
+The original Hull-cell apparatus geometry, analog dial artwork, and settings
+labels implemented in labs/chemistry/chem-hull-cell/scene.py are by
+the CL project and dedicated to CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+DejaVuSans.ttf is DejaVu Sans, from the installed Debian fonts-dejavu-core
+package; its redistribution terms are in DejaVuSans-LICENSE.txt.
+https://dejavu-fonts.github.io/
+
+The shared laboratory background is provided unmodified by alienlab/kit.
+Its OpenGameArt and Poly Haven CC0 sources are recorded in alienlab/assets/ASSETS.md.

@@ -1,0 +1,3 @@
+Cabochon geometry and build.py: CL project authors, CC0-1.0.
+Generated locally with trimesh (MIT), using no external geometry.
+The environment also reuses separately documented CC0 shared assets; see alienlab/assets/ASSETS.md.

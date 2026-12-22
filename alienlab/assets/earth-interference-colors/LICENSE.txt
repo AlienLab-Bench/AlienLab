@@ -1,0 +1,4 @@
+Original slide-holder geometry and textures: CL project, 2026.
+Dedicated to the public domain under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+The shared microscope and room assets retain the licences recorded in alienlab/assets/ASSETS.md.

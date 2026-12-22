@@ -1,0 +1,15 @@
+CL original inelastic-collision apparatus — CC0-1.0
+Author: CL project.
+Source: labs/physics/phys-inelastic-collision/scene.py in this repository.
+
+The rail, carts, wheels, contact pads, ballast carriers, ticker-board geometry,
+ink marks, rules, compass and physical clock textures are original procedural
+assets built in memory by scene.py. No downloaded cart mesh is included.
+
+Shared background models are by MilkAndBanana, OpenGameArt Lab Assets, CC0-1.0:
+https://opengameart.org/content/lab-assets
+Shared PBR textures are from Poly Haven, CC0-1.0:
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/floor_tiles_06
+Attributions and original authors are recorded in alienlab/assets/ASSETS.md catalogue.

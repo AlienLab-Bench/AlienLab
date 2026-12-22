@@ -1,0 +1,4 @@
+Original CL assets (printer_frame.glb, recovery_tray.glb and build.py).
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Created procedurally for chem-gellan-print; no third-party mesh content.
+Units: metres, +Z up; printer foot and recovery tray bottom at z=0.

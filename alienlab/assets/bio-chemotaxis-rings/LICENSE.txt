@@ -1,0 +1,4 @@
+Original AlienLab procedural colony mesh and generation script.
+Dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+No third-party geometry, textures or publication figures are included here.

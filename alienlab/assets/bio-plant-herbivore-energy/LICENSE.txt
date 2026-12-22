@@ -1,0 +1,21 @@
+CL original leaf, fourth-instar caterpillar, frass, instrument geometry and
+printed scales: CL project, CC0-1.0. The reproducible metre-scale/z-up mesh
+generator is build.py. Instruments use local Scene3D primitives.
+
+Existing open models reused without alteration:
+MilkAndBanana, Lab Assets, CC0-1.0.
+https://opengameart.org/content/lab-assets
+alienlab/assets/models/beaker.glb; shared laboratory cabinets,
+sink and shelves. Sources and dimension conversion: alienlab/assets/ASSETS.md.
+
+Shared laboratory PBR textures: Poly Haven, CC0.
+painted_plaster_wall (Amal Kumar), wood_table_001 (Dimitrios Savva and
+Rico Cilliers), floor_tiles_06 (Rob Tuytel).
+https://polyhaven.com/license
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/floor_tiles_06
+
+Specific leaf/caterpillar meshes are parameterized local originals so that
+their small physical dimensions and natural arrangement fit sample trays.
+No new third-party downloads were required; no changes to ASSETS.md.

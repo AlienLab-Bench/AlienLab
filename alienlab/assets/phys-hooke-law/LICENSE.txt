@@ -1,0 +1,16 @@
+Hooke-law spring apparatus
+
+Original procedural spring wire, weight disks, ruler texture, carrier, supports,
+and reference marks are by the CL project, released under CC0-1.0.
+Source: labs/physics/phys-hooke-law/scene.py in this repository.
+All dimensions are in metres. No generated image assets are used.
+
+Reused assets (stored in the shared alienlab/assets directory):
+models/iron_stand.glb and models/tube_clamp.glb
+Author: MilkAndBanana
+Source: https://opengameart.org/content/lab-assets
+Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+
+Scene3D.laboratory() also uses the shared MilkAndBanana cabinet/sink meshes
+and Poly Haven CC0 wall, floor, and wood textures. Full attribution is already
+recorded in alienlab/assets/ASSETS.md.

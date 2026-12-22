@@ -1,0 +1,7 @@
+Original Zeeman-etalon apparatus geometry and instrument surface textures:
+CL project, 2026, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+The procedural source is labs/physics/phys-zeeman-etalon/scene.py.
+optical_mount.glb is built by build.py in this directory: original ring mount,
+245 mm optical-axis height above its foot, 90 x 130 mm base; CC0-1.0.
+No downloaded third-party foreground models or generated images are used.
+Shared laboratory background assets retain the licenses in alienlab/assets/ASSETS.md.

@@ -1,0 +1,4 @@
+Original optics-ring geometry and its build.py: CL project contributors, 2026.
+Dedicated to the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+No external mesh, image, font file or third-party source code is included here.

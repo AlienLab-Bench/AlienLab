@@ -1,0 +1,4 @@
+CL project original geometry, CC0-1.0.
+Files: build.py, seed_kernel.glb, leaf.glb, shoot_0.glb through shoot_2.glb,
+root_0.glb through root_2.glb. Created procedurally in this repository.
+https://creativecommons.org/publicdomain/zero/1.0/

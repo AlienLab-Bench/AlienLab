@@ -1,0 +1,4 @@
+Original geometry and scale artwork in this directory: AlienLab / CL project,
+2026. Dedicated to the public domain under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+The source is build.py in this directory. No third-party geometry is included.

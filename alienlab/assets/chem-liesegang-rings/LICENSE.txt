@@ -1,0 +1,4 @@
+Observation tube, procedural apparatus and specimen geometry: CL project, 2026.
+Dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: build.py in this directory; no third-party mesh is incorporated.

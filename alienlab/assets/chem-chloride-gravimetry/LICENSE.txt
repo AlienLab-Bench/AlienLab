@@ -1,0 +1,12 @@
+CC0-1.0
+
+balance.glb, buchner_funnel.glb and watch_glass.glb are scaled and axis-normalized
+versions of MilkAndBanana's Lab Assets (CC0 1.0):
+https://opengameart.org/content/lab-assets
+https://opengameart.org/sites/default/files/lab_assets.zip
+Original assets: Misc/misc_scale.glb, Funnels/funnel_b_chner_funnel.glb,
+Dishes/dish_watch_glass.glb. Original archive is already held in this repository.
+
+agcl_grain.glb and procedural scene geometry/textures are original CL project
+work, dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/

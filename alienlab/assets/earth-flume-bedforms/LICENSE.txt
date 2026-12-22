@@ -1,0 +1,4 @@
+Original procedural geometry and textures by the CL project, 2026.
+CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Files: build.py, sand.png, flat_bed.glb, rippled_bed.glb.
+No third-party geometry, photographs, or generated images.

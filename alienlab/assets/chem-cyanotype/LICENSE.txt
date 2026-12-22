@@ -1,0 +1,9 @@
+Cyanotype-specific procedural geometry and textures
+Author: CL project, 2026
+License: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Original metre-scale paper disc, colour reference card, contact frame,
+rinse basin, vial crystals and UV housing. No generated images are used.
+The scene reuses MilkAndBanana's CC0 laboratory pipette and the common
+laboratory furniture/PBR assets documented in alienlab/assets/ASSETS.md.
+No third-party source file is newly bundled in this directory.

@@ -1,0 +1,8 @@
+Original geometry in build.py, helical_spring.glb, grooved_pulley.glb and
+slotted_weight.glb is by the CL project, dedicated to the public domain under
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ .
+No third-party geometry is included in these three assets.
+
+The scene also reuses existing shared MilkAndBanana / OpenGameArt Lab Assets
+(CC0-1.0), and the shared Poly Haven CC0 PBR textures. Their original sources,
+authors and metre-scale conversions are documented in alienlab/assets/ASSETS.md.

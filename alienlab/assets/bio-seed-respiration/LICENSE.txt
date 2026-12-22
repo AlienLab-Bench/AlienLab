@@ -1,0 +1,12 @@
+CL project original geometry, CC0-1.0.
+Files: build.py, respiration_chamber.glb, pea_seed.glb.
+Created procedurally in this repository; no third-party geometry was used for these assets.
+The procedural catch dish and collected-fluid geometry in the environment's
+drawing.py are also CL original work under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The scene also reuses the shared laboratory, beaker and flask models by
+MilkAndBanana, OpenGameArt Lab Assets, CC0-1.0:
+https://opengameart.org/content/lab-assets
+and the existing Poly Haven CC0 floor, wood and wall textures recorded in
+alienlab/assets/ASSETS.md. No external assets are copied into this directory.

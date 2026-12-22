@@ -1,0 +1,9 @@
+Pinhole camera apparatus, projected fields and printed references
+Author: CL project
+License: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Source: labs/physics/phys-pinhole-image/scene.py
+
+The shared laboratory background and glass beaker reuse the existing
+MilkAndBanana Lab Assets (OpenGameArt), CC0-1.0, and Poly Haven CC0 textures,
+as already documented in alienlab/assets/ASSETS.md. No external image or source
+textbook artwork is redistributed by this environment.

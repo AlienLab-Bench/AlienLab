@@ -1,0 +1,5 @@
+Original observation tube, settled-bed and soap-crystal geometry: CL project.
+Dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Reproducible source: build.py in this directory.
+Shared third-party assets are documented in alienlab/assets/ASSETS.md.

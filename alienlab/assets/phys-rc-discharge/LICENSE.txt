@@ -1,0 +1,5 @@
+Original oscilloscope geometry: 3D Assets / 3DAssets.dev, CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source and derivation: see SOURCE.md.
+
+RC-specific original procedural geometry and graticule: CL project, CC0-1.0.

@@ -1,0 +1,7 @@
+River sediment apparatus: CL project, CC0-1.0.
+The trough, support cradle, sediment grains, printed rulers, split collecting
+basin, settling chamber and mineral inspection pan are procedural geometry in
+labs/earth/earth-river-sediment/scene.py, in metres with z upward.
+No additional third-party files were downloaded.
+The scene reuses the shared MilkAndBanana/OpenGameArt CC0 iron stand and lab
+furniture, and Poly Haven CC0 textures documented in alienlab/assets/ASSETS.md.
